@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>شجرة الأمنيات 🎄</title><link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true">❄　　✦　　 ❄　　 ✧　　❄</div>
+  <main class="page">
+    <p class="eyebrow">A LITTLE CHRISTMAS MAGIC</p>
+    <h1>شجرة الأمنيات 🎄</h1>
+    <p class="intro">سيب رسالة حلوة وعلّق أمنيتك على الشجرة ✨</p>
+    <div class="tree-wrap">
+      <div class="star">★</div><div class="tree">🎄</div>
+      <div class="lights">🟡 🔴 🟡 🔵 🟣 🟡 🔴</div>
+      <div class="trunk"></div>
+    </div>
+    <section class="panel">
+      <h2>اكتب رسالتك</h2>
+      <form id="messageForm">
+        <label for="sender">اسمك (اختياري)</label>
+        <input id="sender" maxlength="45" placeholder="اكتب اسمك أو سيبه فاضي">
+        <label for="message">رسالتك</label>
+        <textarea id="message" maxlength="700" required placeholder="اكتب أمنيتك أو رسالتك هنا..."></textarea>
+        <button id="sendBtn" type="submit">علّق رسالتك على الشجرة ✨</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+    <footer>مع أطيب الأمنيات ❤️</footer>
+  </main>
+</body></html>
